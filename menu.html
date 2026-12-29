@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المنيو | مشويات حاتي أبو سمرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{background:#14110f;color:#f6efe2;font-family:"Cairo",sans-serif;margin:0}
+    .menu-grid{display:grid;grid-template-columns:1fr;gap:10px;padding:0 14px 18px}
+    .menu-item{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 14px;border-radius:12px;background:#1d1815;border:1px solid rgba(245,195,107,.22)}
+    .menu-item strong{color:#f5c36b;white-space:nowrap}
+  </style>
+</head>
+<body class="menu-page">
+  <header>
+    <div class="top-brand">
+      <img
+        src="logo.png"
+        alt="مشويات حاتي أبو سمرة"
+        data-alt="logo.jpg"
+        onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.dataset.alt='';}else{this.remove();}"
+      >
+      <span class="title">منيو مشويات حاتي أبو سمرة</span>
+    </div>
+    <nav class="tabs" aria-label="أقسام المنيو">
+      <a href="index.html">الرئيسية</a>
+      <a href="#offers">العروض</a>
+      <a href="#grills">ركن المشاوي</a>
+      <a href="#meals">الوجبات</a>
+      <a href="#casseroles">الطواجن</a>
+      <a href="#pasta">المكرونات</a>
+      <a href="#grill-section">الجريل</a>
+      <a href="#sandwiches">السندوتشات</a>
+      <a href="#syrian">السوري</a>
+      <a href="#crepes">الكريبات</a>
+      <a href="#sides">الأطباق</a>
+      <a href="#salads">السلطات</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- العروض -->
+    <section id="offers">
+      <h2 class="section-title">العروض</h2>
+      <div class="menu-grid" id="offers-list"></div>
+    </section>
+
+    <!-- 1. ركن المشاوي -->
+    <section id="grills">
+      <h2 class="section-title">ركن المشاوي</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>كيلو كباب ضاني</span><strong>1200 ج</strong></div>
+        <div class="menu-item"><span>كيلو ريش ضاني</span><strong>1300 ج</strong></div>
+        <div class="menu-item"><span>كيلو مشكل مشاوي</span><strong>1200 ج</strong></div>
+        <div class="menu-item"><span>كيلو كباب كندوز</span><strong>1200 ج</strong></div>
+        <div class="menu-item"><span>كيلو استيك كندوز بقري</span><strong>1000 ج</strong></div>
+        <div class="menu-item"><span>كيلو كفتة ضاني</span><strong>800 ج</strong></div>
+        <div class="menu-item"><span>كيلو كفتة كندوز</span><strong>500 ج</strong></div>
+        <div class="menu-item"><span>كيلو طرب ضاني</span><strong>800 ج</strong></div>
+        <div class="menu-item"><span>1 فرخة مشوية فحم</span><strong>360 ج</strong></div>
+        <div class="menu-item"><span>1 فرخة شيش على الفحم</span><strong>380 ج</strong></div>
+        <div class="menu-item"><span>1/2 فرخة مشوية</span><strong>180 ج</strong></div>
+        <div class="menu-item"><span>1/2 فرخة شيش</span><strong>200 ج</strong></div>
+        <div class="menu-item"><span>كيلو شيش طاووق مشوي</span><strong>450 ج</strong></div>
+        <div class="menu-item"><span>1/2 ك شيش طاووق مشوي</span><strong>250 ج</strong></div>
+        <div class="menu-item"><span>كيلو كبدة مشوية ع الفحم</span><strong>500 ج</strong></div>
+        <div class="menu-item"><span>1/2 ك كبدة مشوية ع الفحم</span><strong>250 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 2. الوجبات -->
+    <section id="meals">
+      <h2 class="section-title">الوجبات</h2>
+      <p class="section-note">أرز وخضار وشوربه لسان وسلطة وطحينة وعيش</p>
+      <div class="menu-grid">
+        <div class="menu-item"><span>وجبة 1/4 فرخة وراك</span><strong>110 ج</strong></div>
+        <div class="menu-item"><span>وجبة 1/4 فرخة صدر</span><strong>125 ج</strong></div>
+        <div class="menu-item"><span>وجبة شيش طاووق</span><strong>150 ج</strong></div>
+        <div class="menu-item"><span>وجبة بانية + مكرونة</span><strong>100 ج</strong></div>
+        <div class="menu-item"><span>وجبة كفتة مشوية</span><strong>150 ج</strong></div>
+        <div class="menu-item"><span>وجبة كباب ضاني</span><strong>350 ج</strong></div>
+        <div class="menu-item"><span>وجبة كبدة مشوية</span><strong>150 ج</strong></div>
+        <div class="menu-item"><span>وجبة مشكل كفتة شيش</span><strong>150 ج</strong></div>
+        <div class="menu-item"><span>وجبة مشكل كباب + كفتة</span><strong>250 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 3. الطواجن -->
+    <section id="casseroles">
+      <h2 class="section-title">الطواجن</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>طاجن تورلي باللحمة</span><strong>180 ج</strong></div>
+        <div class="menu-item"><span>طاجن لحمة بالبصل</span><strong>180 ج</strong></div>
+        <div class="menu-item"><span>طاجن بطاطس باللحمة</span><strong>180 ج</strong></div>
+        <div class="menu-item"><span>طاجن بامية باللحمة</span><strong>180 ج</strong></div>
+        <div class="menu-item"><span>طاجن عكاوي باللحمة</span><strong>200 ج</strong></div>
+        <div class="menu-item"><span>طاجن كوارع ورق عنب</span><strong>200 ج</strong></div>
+        <div class="menu-item"><span>طاجن ابن البلد المميز</span><strong>200 ج</strong></div>
+        <div class="menu-item"><span>طاجن أرز معمر باللحمة</span><strong>150 ج</strong></div>
+        <div class="menu-item"><span>طاجن أرز معمر سادة</span><strong>70 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 4. المكرونات -->
+    <section id="pasta">
+      <h2 class="section-title">المكرونات</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>مكرونة بشاميل لحمة</span><strong>60 ج</strong></div>
+        <div class="menu-item"><span>مكرونة كفتة</span><strong>75 ج</strong></div>
+        <div class="menu-item"><span>مكرونة سجق</span><strong>75 ج</strong></div>
+        <div class="menu-item"><span>مكرونة كبدة</span><strong>70 ج</strong></div>
+        <div class="menu-item"><span>مكرونة بانية</span><strong>75 ج</strong></div>
+        <div class="menu-item"><span>مكرونة شاورما</span><strong>80 ج</strong></div>
+        <div class="menu-item"><span>مكرونة سادة بالصلصة</span><strong>35 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 5. قسم الجريل -->
+    <section id="grill-section">
+      <h2 class="section-title">قسم الجريل</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>ورقة لحمة جريل بالبيلة</span><strong>150 ج</strong></div>
+        <div class="menu-item"><span>ورقة مشكل جريل بالبيلة</span><strong>150 ج</strong></div>
+        <div class="menu-item"><span>ورقة كبدة جريل بالبيلة</span><strong>125 ج</strong></div>
+        <div class="menu-item"><span>ورقة سجق جريل بالبيلة</span><strong>125 ج</strong></div>
+        <div class="menu-item"><span>حواوشي لحم</span><strong>50 ج</strong></div>
+        <div class="menu-item"><span>حواوشي لحمة + موزاريلا</span><strong>65 ج</strong></div>
+        <div class="menu-item"><span>حواوشي لحمة سجق</span><strong>80 ج</strong></div>
+        <div class="menu-item"><span>طلب كبدة إسكندراني</span><strong>100 / 75 / 50 ج</strong></div>
+        <div class="menu-item"><span>طلب سجق إسكندراني</span><strong>100 / 80 / 60 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 6. السندوتشات -->
+    <section id="sandwiches">
+      <h2 class="section-title">السندوتشات</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>استيك بقري مشوي</span><strong>80 ج</strong></div>
+        <div class="menu-item"><span>كفتة مشوية</span><strong>70 / 50 ج</strong></div>
+        <div class="menu-item"><span>طرب مشوي</span><strong>100 / 80 ج</strong></div>
+        <div class="menu-item"><span>شيش طاووق</span><strong>60 ج</strong></div>
+        <div class="menu-item"><span>كبدة مشوية</span><strong>50 ج</strong></div>
+        <div class="menu-item"><span>كبدة إسكندراني</span><strong>35 ج</strong></div>
+        <div class="menu-item"><span>سجق إسكندراني</span><strong>40 ج</strong></div>
+        <div class="menu-item"><span>سجق مشوي</span><strong>50 ج</strong></div>
+        <div class="menu-item"><span>كبدة وقوانص</span><strong>25 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 7. ركن ساندوتشات السوري -->
+    <section id="syrian">
+      <h2 class="section-title">ركن ساندوتشات السوري</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>سوري بطاطس</span><strong>30 ج</strong></div>
+        <div class="menu-item"><span>سوري كرسبي فرايز</span><strong>70 ج</strong></div>
+        <div class="menu-item"><span>سوري بانية فرايز</span><strong>70 ج</strong></div>
+        <div class="menu-item"><span>سوري شاورما جريل</span><strong>80 ج</strong></div>
+        <div class="menu-item"><span>سوري بطاطس سوسيس</span><strong>50 ج</strong></div>
+        <div class="menu-item"><span>سوري كفتة مشوية</span><strong>70 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 8. ركن الكريبات -->
+    <section id="crepes">
+      <h2 class="section-title">ركن الكريبات</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>كريب بطاطس</span><strong>60 ج</strong></div>
+        <div class="menu-item"><span>كريب سوسيس</span><strong>80 ج</strong></div>
+        <div class="menu-item"><span>كريب سجق</span><strong>90 ج</strong></div>
+        <div class="menu-item"><span>كريب شاورما فراخ</span><strong>100 ج</strong></div>
+        <div class="menu-item"><span>كريب شيش طاووق</span><strong>100 ج</strong></div>
+        <div class="menu-item"><span>كريب بانية فرايز</span><strong>100 ج</strong></div>
+        <div class="menu-item"><span>كريب كرسبي فرايز</span><strong>100 ج</strong></div>
+        <div class="menu-item"><span>كريب كفتة</span><strong>100 ج</strong></div>
+        <div class="menu-item"><span>كريب برجر</span><strong>100 ج</strong></div>
+        <div class="menu-item"><span>كريب مشكل فراخ</span><strong>150 ج</strong></div>
+        <div class="menu-item"><span>كريب مشكل لحوم</span><strong>150 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 9. الأطباق -->
+    <section id="sides">
+      <h2 class="section-title">الأطباق</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>أرز بشعريه</span><strong>30 / 25 / 15 ج</strong></div>
+        <div class="menu-item"><span>أرز بسمتي</span><strong>70 / 50 / 30 ج</strong></div>
+        <div class="menu-item"><span>شوربة لسان عصفور</span><strong>10 ج</strong></div>
+        <div class="menu-item"><span>شوربة كوارع</span><strong>70 ج</strong></div>
+        <div class="menu-item"><span>بطاطس فرايز</span><strong> 50 / 30 ج</strong></div>
+        <div class="menu-item"><span>طبق ورق عنب</span><strong>60 ج</strong></div>
+        <div class="menu-item"><span>طبق مشكل</span><strong>50 ج</strong></div>
+        <div class="menu-item"><span>طبق ممبار 1/4 ك</span><strong>75 ج</strong></div>
+        <div class="menu-item"><span>طبق سمبوسة لحم 5 قطع</span><strong>75 ج</strong></div>
+        <div class="menu-item"><span>طبق سمبوسة جبن 5 قطع</span><strong>50 ج</strong></div>
+        <div class="menu-item"><span>فرد حمام محشي بطاطس</span><strong>210 ج</strong></div>
+      </div>
+    </section>
+
+    <!-- 10. السلطات -->
+    <section id="salads">
+      <h2 class="section-title">السلطات</h2>
+      <div class="menu-grid">
+        <div class="menu-item"><span>سلطة خضراء</span><strong>7 ج</strong></div>
+        <div class="menu-item"><span>طحينة</span><strong>7 ج</strong></div>
+        <div class="menu-item"><span>ثومية</span><strong>10 ج</strong></div>
+        <div class="menu-item"><span>مخلل</span><strong>7 ج</strong></div>
+        <div class="menu-item"><span>بابا غنوج</span><strong>10 ج</strong></div>
+        <div class="menu-item"><span>علبة باذنجان</span><strong>10 ج</strong></div>
+        <div class="menu-item"><span>مياه معدنية كبيرة</span><strong>15 ج</strong></div>
+        <div class="menu-item"><span>ليتر بيبسي</span><strong>35 ج</strong></div>
+        <div class="menu-item"><span>كانز بيبسي</span><strong>20 ج</strong></div>
+      </div>
+    </section>
+</main>
+  <script src="cart.js"></script>
+</body>
+
+</body>
+</html>
