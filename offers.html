@@ -75,7 +75,27 @@
       <p class="offers-empty-text">لا يتوفر عروض الان</p>
     </div>
   </main>
-  <script src="cart.js"></script>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".menu-item").forEach((item, i) => {
+      if (item.querySelector("button")) return;
+      const name = (item.querySelector("span")?.textContent || "").trim();
+      const rawPrice = (item.querySelector("strong")?.textContent || "").trim();
+      const price = Number((rawPrice.match(/\d[\d,]*/) || ["0"])[0].replace(/,/g, "")) || 0;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = "أضف";
+      btn.style.cssText = "background:#f5c36b;color:#14110f;border:0;border-radius:8px;padding:6px 12px;font-family:Cairo,sans-serif;font-weight:800;cursor:pointer;";
+      btn.onclick = () => {
+        if (typeof window.addToCart === "function") window.addToCart({ id: "m-" + i, name, price, rawPrice });
+        else if (typeof window.addItem === "function") window.addItem({ id: "m-" + i, name, price, rawPrice });
+      };
+      item.appendChild(btn);
+    });
+  });
+</script>
+<script src="cart.js"></script>
+
 </body>
 
 </body>
