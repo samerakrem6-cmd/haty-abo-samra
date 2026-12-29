@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الصواني | مشويات حاتي أبو سمرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * { box-sizing: border-box; }
+    body.trays-page {
+      margin: 0;
+      min-height: 100vh;
+      background: #14110f;
+      color: #f6efe2;
+      font-family: "Cairo", sans-serif;
+    }
+    .trays-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 18px 14px 28px;
+      display: grid;
+      gap: 14px;
+    }
+    .trays-heading {
+      margin: 0 0 4px;
+      color: #f5c36b;
+      font-size: 1.45rem;
+      font-weight: 800;
+      text-align: center;
+    }
+    .tray-card {
+      background: #1d1815;
+      border: 1px solid rgba(245, 195, 107, 0.28);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+    }
+    .tray-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .tray-title {
+      margin: 0;
+      color: #f5c36b;
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+    .tray-price {
+      background: rgba(245, 195, 107, 0.14);
+      color: #f5c36b;
+      border: 1px solid rgba(245, 195, 107, 0.4);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .tray-serves {
+      display: inline-block;
+      margin-bottom: 10px;
+      font-size: 0.88rem;
+      color: #d8ccb8;
+      font-weight: 700;
+    }
+    .tray-desc {
+      margin: 0;
+      line-height: 1.85;
+      font-size: 0.98rem;
+      color: #f6efe2;
+    }
+    .trays-note {
+      text-align: center;
+      color: #f5c36b;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 8px 4px 0;
+    }
+  </style>
+</head>
+<body class="trays-page">
+  <header>
+    <div class="top-brand">
+      <img
+        src="logo.png"
+        alt="مشويات حاتي أبو سمرة"
+        data-alt="logo.jpg"
+        onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.dataset.alt='';}else{this.remove();}"
+      >
+      <span class="title">مشويات حاتي أبو سمرة</span>
+    </div>
+    <nav class="tabs" aria-label="التنقل">
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html">المنيو</a>
+      <a href="trays.html">الصواني</a>
+      <a href="offers.html">العروض</a>
+    </nav>
+  </header>
+
+  <main class="trays-wrap">
+    <h1 class="trays-heading">الصواني</h1>
+
+    <article class="tray-card">
+      <div class="tray-top">
+        <h2 class="tray-title">صينية ابن البلد</h2>
+        <span class="tray-price">1250 ج</span>
+      </div>
+      <span class="tray-serves">تكفي 5 أفراد</span>
+      <p class="tray-desc">
+        كيلو أرز بسمتي + 1/2 كفتة + 1/2 فراخ + 1/2 طرب + 1/2 ممبار + 1/2 حواوشي مشكل + 5 شوربة + 5 طحينة ومخلل
+      </p>
+    </article>
+
+    <article class="tray-card">
+      <div class="tray-top">
+        <h2 class="tray-title">صينية الأكابر</h2>
+        <span class="tray-price">2750 ج</span>
+      </div>
+      <p class="tray-desc">
+        2 كيلو أرز بسمتي + كفتة + 1/2 كبدة + 1/2 طرب + 1/2 استيك + 1/2 مشكل + 1/2 ممبار + 2 طاجن محشي + 2 طاجن ملوخية + 2 فرد حمام + ورق عنب + 6 كوارع + 5 سمبوسة + لسان عصفور + 5 شوربة + 5 طحينة ومخلل
+      </p>
+    </article>
+
+    <article class="tray-card">
+      <div class="tray-top">
+        <h2 class="tray-title">مليب العائلة</h2>
+        <span class="tray-price">850 ج</span>
+      </div>
+      <span class="tray-serves">تكفي 4 أفراد</span>
+      <p class="tray-desc">
+        فرخة مشوية + 1/2 ك كفتة + 1/2 ممبار بالخلطة + 1/2 أرز بسمتي + 4 قطع سمبوسة + سلطات وعيش
+      </p>
+    </article>
+
+    <div class="trays-note">توجد صواني حسب الطلب</div>
+  </main>
+    <script src="cart.js"></script>
+</body>
+
+</body>
+</html>
