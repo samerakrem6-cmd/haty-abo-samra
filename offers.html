@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>العروض | مشويات حاتي أبو سمرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #14110f;
+      color: #f6efe2;
+      font-family: "Cairo", sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+    main.offers-center {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    .offers-box {
+      width: 100%;
+      max-width: 460px;
+      padding: 36px 22px;
+      border-radius: 18px;
+      background: #1d1815;
+      border: 1px dashed rgba(245, 195, 107, 0.45);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .offers-heading {
+      margin: 0 0 10px;
+      color: #f5c36b;
+      font-size: 1.4rem;
+      font-weight: 800;
+    }
+    .offers-empty-text {
+      margin: 0;
+      color: #f6efe2;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-brand">
+      <img
+        src="logo.png"
+        alt="مشويات حاتي أبو سمرة"
+        data-alt="logo.jpg"
+        onerror="if(this.dataset.alt){this.src=this.dataset.alt;this.dataset.alt='';}else{this.remove();}"
+      >
+      <span class="title">مشويات حاتي أبو سمرة</span>
+    </div>
+    <nav class="tabs" aria-label="التنقل">
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html">المنيو</a>
+      <a href="offers.html">العروض</a>
+    </nav>
+  </header>
+
+  <main class="offers-center">
+    <div class="offers-box">
+      <h1 class="offers-heading">العروض</h1>
+      <p class="offers-empty-text">لا يتوفر عروض الان</p>
+    </div>
+  </main>
+  <script src="cart.js"></script>
+</body>
+
+</body>
+</html>
