@@ -19,7 +19,7 @@
     } catch {}
   };
 
-  const formatPrice = (n) => `${Number(n || 0).toLocaleString("ar-EG")} ج`;
+  const formatPrice = (n) => `${Number(n || 0).toLocaleString("en-US")} ج`;
   const getCount = () => cart.reduce((sum, item) => sum + item.qty, 0);
   const getTotal = () => cart.reduce((sum, item) => sum + item.qty * item.price, 0);
 
