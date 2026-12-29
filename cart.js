@@ -275,5 +275,14 @@
     document.addEventListener("DOMContentLoaded", render);
   } else {
     render();
+  document.addEventListener("click", (e) => {
+    const item = e.target.closest?.(".menu-item");
+    if (!item || e.target.closest("a, button")) return;
+    const name = item.querySelector("span")?.textContent?.trim();
+    const raw = item.querySelector("strong")?.textContent?.trim() || "";
+    const price = Number((raw.match(/\d[\d,]*/) || ["0"])[0].replace(/,/g, "")) || 0;
+    if (name) addItem({ id: `${name}__${raw}`, name, price });
+  });
+
   }
 })();
